@@ -4,9 +4,9 @@
 
 **صفحة التحميل:** https://tavu.ollootech.com/download.html
 
-**ويندوز:** [Tavu-Setup.exe](https://github.com/HaniArabi1/tavu-app/raw/main/Tavu-Setup.exe)
+**ويندوز:** [Tavu-Setup.exe](https://github.com/ollootech/tavu-app/raw/main/Tavu-Setup.exe)
 
-**أندرويد:** [Tavu.apk](https://github.com/HaniArabi1/tavu-app/raw/main/Tavu.apk)
+**أندرويد:** [Tavu.apk](https://github.com/ollootech/tavu-app/raw/main/Tavu.apk)
 
 النسخة الحالية: 1.8.0
 
